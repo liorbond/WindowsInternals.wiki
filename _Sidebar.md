@@ -1,7 +1,6 @@
 * **File Documentation**
 * **Basic Terms**
-* **Versioning**
-    * Introduction and Brief
+* **Versioning Conventions**
 * **Win API and the SDK**
     * Introduction and Brief
 * **Processes**
