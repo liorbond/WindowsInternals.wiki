@@ -18,7 +18,7 @@ Windows 8.1            | 6.3                     | October 2013
 Windows Server 2012 R2 | 6.3                     | October 2013
 Windows 10             | 10.0 (build 10240)      | July 2015
 Windows 10             | version 1511 10.0       | November 2015
-Windows 10             | version 1607
+Windows 10             | version 1607            | July 2016 
 (Anniversary Update)
 10.0 (build 14393) July 2016
 Windows Server 2016 10.0 (build 14393) October 2016
